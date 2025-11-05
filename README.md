@@ -22,4 +22,5 @@
 - [LinkedIn](https://linkedin.com/in/nalwoga-immaculate-ba6899318)
 - [Portfolio](https://nalwogaimmaculate3.wixsite.com/immy-1)
 
-
+💡 Fun Fact
+I love turning spreadsheets into stories. Every chart, formula, and insight is a step toward smarter decisions.
