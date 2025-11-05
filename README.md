@@ -20,6 +20,6 @@
 
 ## 📫 Let’s Connect
 - [LinkedIn](https://linkedin.com/in/nalwoga-immaculate-ba6899318)
-- [Portfolio]([your Wix link here](https://nalwogaimmaculate3.wixsite.com/immy-1)
+- [Portfolio](https://nalwogaimmaculate3.wixsite.com/immy-1)
 
 
