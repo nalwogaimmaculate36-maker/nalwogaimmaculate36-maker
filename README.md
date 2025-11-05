@@ -1,16 +1,25 @@
-## Hi there 👋
+👋 Hi, I'm Immaculate Nalwoga
 
-<!--
-**nalwogaimmaculate36-maker/nalwogaimmaculate36-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Analyst | Excel • SQL • Python • Power BI  
+📍 Based in Uganda Kampala | Open to remote opportunities
 
-Here are some ideas to get you started:
+## 🔍 What I Do
+- Clean and transform messy datasets into actionable insights
+- Build dashboards and visualizations for decision-making
+- Forecast trends using Excel modeling and Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects
+- [US Debt Tracker](https://github.com/nalwogaimmaculate36-maker/US-Debt-Tracker):
+   Forecasting and visualizing U.S. public debt trends
+  
+- [UFood Data Analysis](https://github.com/nalwogaimmaculate36-maker/UFood-Data-Analysis):
+   Customer segmentation and campaign optimization
+  
+- [Bitcoin Price Scraper](https://github.com/nalwogaimmaculate36-maker/bitcoin-price-scraper):
+ Automated data pipeline for crypto pricing
+
+## 📫 Let’s Connect
+- [LinkedIn](https://linkedin.com/in/nalwoga-immaculate-ba6899318)
+- [Portfolio]([your Wix link here](https://nalwogaimmaculate3.wixsite.com/immy-1)
+
+
